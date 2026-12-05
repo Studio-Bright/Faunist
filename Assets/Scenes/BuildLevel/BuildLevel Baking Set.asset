@@ -442,12 +442,12 @@ MonoBehaviour:
     - 1a522103faef3da45ae5d9e783c0e205
     m_Values:
     - hasProbeVolume: 1
-      bakeScene: 1
+      bakeScene: 0
       bounds:
         m_Center: {x: 0, y: 0, z: 0}
         m_Extent: {x: 81, y: 81, z: 81}
     - hasProbeVolume: 1
-      bakeScene: 1
+      bakeScene: 0
       bounds:
         m_Center: {x: 0, y: 0, z: 0}
         m_Extent: {x: 81, y: 81, z: 81}

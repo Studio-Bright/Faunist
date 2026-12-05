@@ -5,6 +5,7 @@ public class VFXSpawner : MonoBehaviour
     public GameObject boomVFX;
     public KnockbackTrigger knockbackTrigger;
 
+
     public void PlayBoom(Vector3 position)
     {
         GameObject vfx = Instantiate(
@@ -21,4 +22,7 @@ public class VFXSpawner : MonoBehaviour
             knockbackTrigger.Explode();
         }
     }
+    
+
+
 }

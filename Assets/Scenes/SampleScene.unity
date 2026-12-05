@@ -200,6 +200,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Ladder
   topPoint: {fileID: 105802147}
   bottomPoint: {fileID: 421135935}
+  frontClimbTrigger: {fileID: 0}
 --- !u!4 &19782017 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: cf4ea55b83d980248a49abc00df33714, type: 3}
@@ -468,6 +469,8 @@ MonoBehaviour:
   ladderGrabDistance: 0.6
   ladderSpeed: 3
   switcher: {fileID: 0}
+  knockbackForce: 8
+  knockbackDuration: 0.25
 --- !u!114 &52176174
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5051,6 +5054,9 @@ MonoBehaviour:
   containedLiquid: 0
   woodType: 2
   rb: {fileID: 0}
+  placementCollisionMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
   holdableInHands: 0
   handPositionOffset: {x: 0, y: 0, z: 0}
   handRotationOffset: {x: 0, y: 0, z: 0}
@@ -9458,7 +9464,6 @@ MonoBehaviour:
   cube2: {fileID: 1144056413}
   cube3: {fileID: 1026132162}
   cube4: {fileID: 1391442395}
-  isInteractable: 0
 --- !u!65 &1850680724
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -9803,6 +9808,7 @@ MonoBehaviour:
   waterVFXSpawnPoint: {fileID: 0}
   bottleSnapPoint: {fileID: 0}
   bottleSlot: {fileID: 0}
+  currentBottle: {fileID: 0}
   ingredientDropPoint: {fileID: 0}
   destroyVisualAfter: 2
 --- !u!4 &2048996435
